@@ -14,7 +14,7 @@ This is an example of fitting pseudo data for the paper
 ## Install `lvmcorr` R package and its dependence
 ## for the first time running
 
-required_packages <- c("Rcpp", "RcppArmadillo", "RcppProgress", "RcppDist")
+required_packages <- c("Rcpp", "RcppArmadillo", "RcppProgress", "RcppDist", "RcppTN")
 new_packages <- required_packages[!(required_packages %in% installed.packages()[,"Package"])]
 if(length(new_packages)) install.packages(new_packages)
 
@@ -25,8 +25,7 @@ if(!"lvmcorr" %in% installed.packages()) install.packages("Source/lvmcorr_0.1.1.
 ## Load synthetic data
 
 rm(list = ls())
-# load("UKHLS9_synthetic.rda")
-load("UKHLS9_real.rda")
+load("UKHLS9_synthetic.rda")
 
 ##############################################
 ## Load lvmcorr package
